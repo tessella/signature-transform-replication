@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.sigkernel/
+env/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Local artifacts (results are committed selectively under results/)
+*.pkl
+*.log

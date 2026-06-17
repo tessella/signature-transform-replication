@@ -1,0 +1,11 @@
+# Tested with Python 3.12
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.16.3
+sktime==0.40.1
+iisignature==0.24
+tqdm==4.67.1
+
+# Optional: only needed if you re-fetch raw series instead of using data/
+pandas-datareader==0.10.0

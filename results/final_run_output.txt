@@ -1,0 +1,188 @@
+======================================================================
+Final Replication: Gu et al. (2025) Table A.3
+======================================================================
+Data:        328 obs, 2018-01-03 to 2024-04-10
+Origins:     40 (2023-04-05 to 2024-01-03)
+Window:      l = 40
+Sig depth:   N = 2
+Temperature: γ = 0.005
+Lambda:      λ = 0.0001
+Time aug:    True
+Self-match:  included (paper default)
+Horizon:     ΔT = 12
+
+  Origin 1/40: 2023-04-05 (idx=274)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=0.6734%, sum=8.0803%  (paper: 0.32%)
+
+  Origin 2/40: 2023-04-12 (idx=275)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=0.9329%, sum=11.1943%  (paper: 0.29%)
+
+  Origin 3/40: 2023-04-19 (idx=276)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=1.3564%, sum=16.2769%  (paper: 0.43%)
+
+  Origin 4/40: 2023-04-26 (idx=277)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=1.0996%, sum=13.1948%  (paper: 0.24%)
+
+  Origin 5/40: 2023-05-03 (idx=278)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=0.7999%, sum=9.5987%  (paper: 0.18%)
+
+  Origin 6/40: 2023-05-10 (idx=279)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=1.1274%, sum=13.5287%  (paper: 0.15%)
+
+  Origin 7/40: 2023-05-17 (idx=280)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=1.1786%, sum=14.1426%  (paper: 0.18%)
+
+  Origin 8/40: 2023-05-24 (idx=281)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=0.8078%, sum=9.6933%  (paper: 0.11%)
+
+  Origin 9/40: 2023-05-31 (idx=282)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=0.8101%, sum=9.7214%  (paper: 0.12%)
+
+  Origin 10/40: 2023-06-07 (idx=283)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=0.7298%, sum=8.7573%  (paper: 0.21%)
+
+  Origin 11/40: 2023-06-14 (idx=284)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100
+    Δt=10: selected 1/15 features, λ=0.000100
+    Δt=11: selected 1/15 features, λ=0.000100
+    Δt=12: selected 1/15 features, λ=0.000100
+    Error: avg=1.2248%, sum=14.6975%  (paper: 0.19%)
+
+  Origin 12/40: 2023-06-21 (idx=285)
+    Δt= 1: selected 1/15 features, λ=0.000100
+    Δt= 2: selected 1/15 features, λ=0.000100
+    Δt= 3: selected 1/15 features, λ=0.000100
+    Δt= 4: selected 1/15 features, λ=0.000100
+    Δt= 5: selected 1/15 features, λ=0.000100
+    Δt= 6: selected 1/15 features, λ=0.000100
+    Δt= 7: selected 1/15 features, λ=0.000100
+    Δt= 8: selected 1/15 features, λ=0.000100
+    Δt= 9: selected 1/15 features, λ=0.000100

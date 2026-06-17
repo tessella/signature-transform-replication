@@ -1,0 +1,81 @@
+
+Building dataset with agg_method='mean'...
+  Shape: (873, 10), date range: 2007-05-16 00:00:00 to 2024-01-31 00:00:00
+
+============================================================
+  Aggregation: mean
+  Data: 318 obs, Origins: 33
+============================================================
+  Origin 1/33 (2023-03-29): 0.67%  [running mean: 0.673%]
+  Origin 6/33 (2023-05-03): 1.13%  [running mean: 0.998%]
+  Origin 11/33 (2023-06-07): 1.22%  [running mean: 0.976%]
+  Origin 16/33 (2023-07-12): 1.15%  [running mean: 1.013%]
+  Origin 21/33 (2023-08-16): 0.67%  [running mean: 0.957%]
+  Origin 26/33 (2023-09-20): 0.39%  [running mean: 0.852%]
+  Origin 31/33 (2023-10-25): 0.19%  [running mean: 0.752%]
+  Origin 33/33 (2023-11-08): 0.51%  [running mean: 0.748%]
+
+  Result: 0.748% ± 0.342%
+
+Building dataset with agg_method='last'...
+  Shape: (873, 10), date range: 2007-05-16 00:00:00 to 2024-01-31 00:00:00
+
+============================================================
+  Aggregation: last
+  Data: 318 obs, Origins: 33
+============================================================
+  Origin 1/33 (2023-03-29): 0.67%  [running mean: 0.673%]
+  Origin 6/33 (2023-05-03): 1.13%  [running mean: 0.998%]
+  Origin 11/33 (2023-06-07): 1.22%  [running mean: 0.976%]
+  Origin 16/33 (2023-07-12): 1.15%  [running mean: 1.013%]
+  Origin 21/33 (2023-08-16): 0.67%  [running mean: 0.957%]
+  Origin 26/33 (2023-09-20): 0.39%  [running mean: 0.852%]
+  Origin 31/33 (2023-10-25): 0.19%  [running mean: 0.752%]
+  Origin 33/33 (2023-11-08): 0.51%  [running mean: 0.748%]
+
+  Result: 0.748% ± 0.342%
+
+Building dataset with agg_method='median'...
+  Shape: (873, 10), date range: 2007-05-16 00:00:00 to 2024-01-31 00:00:00
+
+============================================================
+  Aggregation: median
+  Data: 318 obs, Origins: 33
+============================================================
+  Origin 1/33 (2023-03-29): 0.67%  [running mean: 0.673%]
+  Origin 6/33 (2023-05-03): 1.13%  [running mean: 0.998%]
+  Origin 11/33 (2023-06-07): 1.22%  [running mean: 0.976%]
+  Origin 16/33 (2023-07-12): 1.15%  [running mean: 1.013%]
+  Origin 21/33 (2023-08-16): 0.67%  [running mean: 0.957%]
+  Origin 26/33 (2023-09-20): 0.39%  [running mean: 0.852%]
+  Origin 31/33 (2023-10-25): 0.19%  [running mean: 0.752%]
+  Origin 33/33 (2023-11-08): 0.51%  [running mean: 0.748%]
+
+  Result: 0.748% ± 0.342%
+
+Loading original Final_aggregated.csv...
+
+============================================================
+  Original (pre-built)
+  Data: 318 obs, Origins: 33
+============================================================
+  Origin 1/33 (2023-03-29): 0.67%  [running mean: 0.673%]
+  Origin 6/33 (2023-05-03): 1.13%  [running mean: 0.998%]
+  Origin 11/33 (2023-06-07): 1.22%  [running mean: 0.976%]
+  Origin 16/33 (2023-07-12): 1.15%  [running mean: 1.013%]
+  Origin 21/33 (2023-08-16): 0.67%  [running mean: 0.957%]
+  Origin 26/33 (2023-09-20): 0.39%  [running mean: 0.852%]
+  Origin 31/33 (2023-10-25): 0.19%  [running mean: 0.752%]
+  Origin 33/33 (2023-11-08): 0.51%  [running mean: 0.748%]
+
+  Result: 0.748% ± 0.342%
+
+============================================================
+FREQUENCY ALIGNMENT RESULTS
+============================================================
+  mean        : 0.748% ± 0.342% <-- BEST
+  last        : 0.748% ± 0.342% <-- BEST
+  median      : 0.748% ± 0.342% <-- BEST
+  original    : 0.748% ± 0.342% <-- BEST
+
+  Elapsed: 1257s (21.0m)
